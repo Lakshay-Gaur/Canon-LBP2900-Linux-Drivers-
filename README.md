@@ -66,25 +66,26 @@ sudo ./install.sh --skip-build                       # install prebuilt filter
 sudo ./install.sh --no-register                      # install files only
 ```
 ## The Command for Noobs to install(tested on Kbuntu)
- 1.Download it from release and extract it.
+  1.Download it from release and extract it.
  
- 2.Copy the command below but change the file destination to the folder you extracted just like i did
+  2.Copy the command below but change the file destination to the folder you extracted just like i did.
  
- 3.Plug in the turned on printer
+  3.Plug in the turned on printer.
  
- 4.cd "/home/lakshay/Documents/Default Project/canon-lbp2900-capt"
-sudo apt-get update
-sudo apt-get install -y build-essential libcups2-dev libcupsimage2-dev cups cups-client
-sudo ./install.sh
+  4.cd "/home/lakshay/Documents/Default Project/canon-lbp2900-capt".
+   sudo apt-get update
+   sudo apt-get install -y build-essential libcups2-dev libcupsimage2-dev cups cups-client
+   sudo ./install.sh
 
-5.What that will do on your laptop:
+  5.What that will do on your laptop:.
 
-compile rastertocapt against system CUPS libs
-install filter to /usr/lib/cups/filter/rastertocapt
-install PPD to /usr/share/ppd/canon/Canon-LBP2900.ppd
-blacklist/unload usblp (to avoid USB claim conflicts) and install a udev rule
-auto-detect the connected Canon LBP2900 USB URI (lpinfo -v) and register/enable the CUPS queue
-5.It works but it make have some delay as there is not windows like printer window.
+   compile rastertocapt against system CUPS libs
+   install filter to /usr/lib/cups/filter/rastertocapt
+   install PPD to /usr/share/ppd/canon/Canon-LBP2900.ppd
+   blacklist/unload usblp (to avoid USB claim conflicts) and install a udev rule
+   auto-detect the connected Canon LBP2900 USB URI (lpinfo -v) and register/enable the CUPS queue
+
+  6.It works but it make have some delay as there is not windows like printer window.
 
 ## Build a .deb package
 
