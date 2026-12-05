@@ -67,13 +67,17 @@ sudo ./install.sh --no-register                      # install files only
 ```
 ## The Command for Noobs to install(tested on Kbuntu)
  1.Download it from release and extract it.
+ 
  2.Copy the command below but change the file destination to the folder you extracted just like i did
+ 
  3.Plug in the turned on printer
+ 
  4.cd "/home/lakshay/Documents/Default Project/canon-lbp2900-capt"
 sudo apt-get update
 sudo apt-get install -y build-essential libcups2-dev libcupsimage2-dev cups cups-client
 sudo ./install.sh
-4.What that will do on your laptop:
+
+5.What that will do on your laptop:
 
 compile rastertocapt against system CUPS libs
 install filter to /usr/lib/cups/filter/rastertocapt
