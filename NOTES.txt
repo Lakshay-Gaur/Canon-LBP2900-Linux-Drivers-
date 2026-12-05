@@ -1,0 +1,11 @@
+This package vendors the open-source CAPT filter source from:
+  https://github.com/agalakhov/captdriver (commit 175f8ff, master at time of packaging)
+
+Key local fixes applied for modern toolchains / robustness:
+- rastertocapt.c: fixed SIGTERM handler setup (was calling do_cancel() instead of passing handler),
+  added missing signal-handler cleanup/exit path braces, and made cancel path null-safe.
+- capt-command.c: added missing <unistd.h> include (sleep).
+- paper.c: added <string.h> include and bounded media_size copy.
+
+The filter is built against system CUPS headers/libs (libcups2-dev, libcupsimage2-dev)
+using cups-config; no Canon proprietary binaries or ccpd daemon are used.
